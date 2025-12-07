@@ -1,0 +1,154 @@
+/* Общие стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    color: #222;
+    line-height: 1.6;
+    background: #fff;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+header {
+    background: #111;
+    color: #fff;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+header h1 {
+    display: inline-block;
+    font-family: 'Montserrat', sans-serif;
+}
+header nav {
+    float: right;
+}
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+}
+header nav a:hover {
+    color: #f0c040;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: #f2f2f2;
+}
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    font-family: 'Montserrat', sans-serif;
+}
+.hero p {
+    font-size: 1.3rem;
+}
+
+/* PROJECTS */
+.projects {
+    padding: 80px 20px;
+    background: #fff;
+}
+.projects h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+    font-family: 'Montserrat', sans-serif;
+}
+.projects .grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.project {
+    flex: 1 1 300px;
+    max-width: 350px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+.project:hover {
+    transform: translateY(-10px);
+}
+.project img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* ABOUT */
+.about {
+    padding: 80px 20px;
+    background: #f9f9f9;
+}
+.about h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: 'Montserrat', sans-serif;
+}
+.about p {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* CONTACT */
+.contact {
+    padding: 80px 20px;
+    background: #fff;
+}
+.contact h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: 'Montserrat', sans-serif;
+}
+.contact p {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+.contact a {
+    color: #111;
+    text-decoration: none;
+    font-weight: 600;
+}
+.contact a:hover {
+    color: #f0c040;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* Анимация при скролле можно добавить позже */
+@media (max-width: 768px) {
+    header nav {
+        float: none;
+        text-align: center;
+        margin-top: 10px;
+    }
+    .projects .grid {
+        flex-direction: column;
+        align-items: center;
+    }
+}
